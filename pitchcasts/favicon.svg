@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- Pitchcasts brand mark: the Prow icon -->
+  <path d="M24 3 C16 11 13 19 13 26 C13 37 18 45 24 45 C30 45 35 37 35 26 C35 19 32 11 24 3 Z" fill="#113026" stroke="#E1B12C" stroke-width="1.6" shape-rendering="geometricPrecision" vector-effect="non-scaling-stroke"/>
+  <g stroke="#E1B12C" stroke-width="1.1" stroke-linecap="round" opacity="0.55" fill="none" shape-rendering="crispEdges">
+    <path d="M19 13 V38" vector-effect="non-scaling-stroke"/>
+    <path d="M29 13 V38" vector-effect="non-scaling-stroke"/>
+    <path d="M19 19 H29" vector-effect="non-scaling-stroke"/>
+    <path d="M19 25 H29" vector-effect="non-scaling-stroke"/>
+    <path d="M19 31 H29" vector-effect="non-scaling-stroke"/>
+    <path d="M19 16 H15.8" vector-effect="non-scaling-stroke"/>
+    <path d="M19 22 H13.4" vector-effect="non-scaling-stroke"/>
+    <path d="M19 28 H13.4" vector-effect="non-scaling-stroke"/>
+    <path d="M19 34 H15.8" vector-effect="non-scaling-stroke"/>
+    <path d="M29 16 H32.2" vector-effect="non-scaling-stroke"/>
+    <path d="M29 22 H34.6" vector-effect="non-scaling-stroke"/>
+    <path d="M29 28 H34.6" vector-effect="non-scaling-stroke"/>
+    <path d="M29 34 H32.2" vector-effect="non-scaling-stroke"/>
+  </g>
+  <path d="M24 3 C21 6 19.5 9 19 12 L29 12 C28.5 9 27 6 24 3 Z" fill="#800020" stroke="none"/>
+</svg>
